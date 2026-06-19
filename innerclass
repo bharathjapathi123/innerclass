@@ -1,0 +1,23 @@
+class Student:
+    def __init__(self, name, roll_no):
+        self.name = name
+        self.roll_no = roll_no
+        self.laptop = self.Laptop()
+
+    class Laptop:
+        def __init__(self):
+            self.brand = "XMP"
+            self.ram = "12GB"
+
+        def show(self):
+            print("Brand:", self.brand)
+            print("RAM:", self.ram)
+
+
+s1 = Student("Bharath", 101)
+
+print("Name:", s1.name)
+
+print("Roll No:", s1.roll_no)
+
+s1.laptop.show()
